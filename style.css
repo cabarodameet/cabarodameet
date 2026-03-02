@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+.gold-text {
+    background: linear-gradient(90deg,#d4af37,#f5e6a8,#d4af37);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    padding:20px 10%;
+    background:rgba(0,0,0,0.8);
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+.navbar a {
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+.section {
+    padding:120px 10%;
+}
+
+.btn-gold {
+    background:linear-gradient(90deg,#d4af37,#f5e6a8);
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+footer {
+    text-align:center;
+    padding:30px;
+    background:#000;
+    color:#777;
+}
